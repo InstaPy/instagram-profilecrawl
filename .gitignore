@@ -26,6 +26,7 @@ parts/
 sdist/
 var/
 profiles/
+instagram_audit.json
 assets/
 *.egg-info/
 .installed.cfg
